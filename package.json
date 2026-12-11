@@ -1,0 +1,25 @@
+{
+  "name": "build-a-real-time-social-media-platform-like-x",
+  "version": "1.0.0",
+  "description": "Build a Real-Time Social Media Platform Like X - Full Stack MERN Internship Project",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "start-backend": "npm start --prefix backend",
+    "dev-backend": "npm run dev --prefix backend",
+    "dev-frontend": "npm run dev --prefix frontend",
+    "build-frontend": "npm run build --prefix frontend"
+  },
+  "keywords": [
+    "mern",
+    "social-media",
+    "x-clone",
+    "twitter-clone",
+    "socket-io",
+    "razorpay",
+    "stripe",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "license": "MIT"
+}
